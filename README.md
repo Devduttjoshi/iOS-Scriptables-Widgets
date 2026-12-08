@@ -1,1 +1,1 @@
-# iOS-Scruptables-widgets
+# iOS-Scriptables-widgets
